@@ -59,7 +59,7 @@ Finally, we tell grandMA3 to listen to our virtual MIDI cable.
 3. Locate **MIDI In Device** and select your **loopMIDI Port** from the dropdown.
 4. Locate **MIDI Timecode Slot** and assign it to your desired Timecode Slot in MA3.
 
-** That's it! Your grandMA3 onPC will now follow your incoming LTC signal.**
+**That's it! Your grandMA3 onPC will now follow your incoming LTC signal.**
 
 ---
 
